@@ -9,6 +9,8 @@
 #ifndef SMARTFACELOCK_FACE_RECOGNIZER_H
 #define SMARTFACELOCK_FACE_RECOGNIZER_H
 
+#include <Arduino.h>
+
 #include "esp_camera.h"
 #include "fd_forward.h"
 #include "fr_forward.h"
